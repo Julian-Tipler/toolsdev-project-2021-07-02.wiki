@@ -1,5 +1,6 @@
 # Weather
 |   column name   | data type |          details          |
 |:---------------:|:---------:|:-------------------------:|
-| date            | integer   | not null                  |
-| temperature     | integer    | not null, indexed, unique |
+| date            | date     | not null                  |
+| time            | time   | not null                  |
+| temperature     | integer   | not null, indexed, unique |
